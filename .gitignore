@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Next.js build & static export
+.next/
+out/
+
+# Firebase & logs
+.firebase/
+firebase-debug.log
+*.log
+
+# Raw large media & scratch
+*.zip
+*.mp4
+src/temp_export_backup/
+src/api_temp_backup/
+
+# Environment
+.env
+.env*.local
