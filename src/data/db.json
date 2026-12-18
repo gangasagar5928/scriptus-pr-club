@@ -1,0 +1,243 @@
+{
+  "content": {
+    "heroBadge": "Official PR Club of GCET • GEI",
+    "heroTitle": "Scriptus",
+    "heroTagline": "Connecting People. Communicating Purpose.",
+    "heroDescription": "Scriptus is the premier Public Relations Club of Galgotias College of Engineering & Technology (GCET) and Galgotias Educational Institutions (GEI). Dedicated to strengthening official communication between students, faculty, and college administration, we facilitate institutional clearances, event approvals, and strategic campus outreach.",
+    "primaryCta": "Join Scriptus",
+    "secondaryCta": "Meet Our Team",
+    "aboutTitle": "Bridging The Campus Ecosystem",
+    "aboutSubtitle": "What We Do",
+    "aboutDescription": "Scriptus serves as the official Public Relations bridge of Galgotias College of Engineering & Technology (GCET) and Galgotias Educational Institutions (GEI), connecting student bodies, faculty and college administration. We coordinate official permissions, documentation, event notices, and institutional representation.",
+    "responsibilitiesTitle": "Core Responsibilities & Capabilities",
+    "responsibilitiesSubtitle": "Delivering institutional excellence and seamless event coordination across GCET & GEI.",
+    "responsibilities": [
+      {
+        "id": "resp-1",
+        "title": "Administrative Coordination",
+        "description": "Obtain the necessary faculty, HOD, Dean, and administrative approvals for initiatives, clubs, and college-wide functions.",
+        "icon": "ShieldCheck"
+      },
+      {
+        "id": "resp-2",
+        "title": "Official Communication",
+        "description": "Manage formal correspondence, official notices, and coordinate information across student bodies and leadership.",
+        "icon": "MessagesSquare"
+      },
+      {
+        "id": "resp-3",
+        "title": "Documentation",
+        "description": "Maintain rigorous approval records, event documentation, protocols, and official campus archives.",
+        "icon": "FolderGit2"
+      },
+      {
+        "id": "resp-4",
+        "title": "Event Reporting",
+        "description": "Prepare comprehensive post-event analytical reports and document completed student and faculty activities.",
+        "icon": "ClipboardList"
+      },
+      {
+        "id": "resp-5",
+        "title": "Organizational Support",
+        "description": "Help ensure that all events and initiatives strictly follow the college's required administrative procedures.",
+        "icon": "Building2"
+      }
+    ],
+    "stats": []
+  },
+  "members": [
+    {
+      "id": "head-1",
+      "name": "Raghav Sharma",
+      "designation": "Club Head",
+      "category": "head",
+      "department": "Core Leadership",
+      "image": "/team/raghav-sharma.webp",
+      "bio": "Leading institutional PR strategy, administrative correspondence, and strategic planning across campus initiatives.",
+      "order": 1,
+      "published": true,
+      "instagram": "https://www.instagram.com/raghav_sharma_1506"
+    },
+    {
+      "id": "head-2",
+      "name": "Rashika Singh",
+      "designation": "Club Head",
+      "category": "head",
+      "department": "Core Leadership",
+      "image": "/team/rashika-singh.webp",
+      "bio": "Spearheading student outreach, inter-departmental synergy, and media communication across college events.",
+      "order": 2,
+      "published": true,
+      "instagram": "https://www.instagram.com/iim_rashi",
+      "linkedin": "https://www.linkedin.com/in/rashika-singh-71382026b/"
+    },
+    {
+      "id": "coord-1",
+      "name": "Aarohi Gupta",
+      "designation": "Coordinator",
+      "category": "coordinator",
+      "department": "IT",
+      "image": "/team/aarohi-gupta.webp",
+      "bio": "Managing technical documentation and event logistics.",
+      "order": 3,
+      "published": true,
+      "instagram": "https://www.instagram.com/aarohi_978_"
+    },
+    {
+      "id": "coord-2",
+      "name": "Abhay Verma",
+      "designation": "Coordinator",
+      "category": "coordinator",
+      "department": "CS AIML",
+      "image": "/team/abhay-verma.webp",
+      "bio": "Digital communication and outreach coordinator.",
+      "order": 4,
+      "published": true,
+      "instagram": "https://www.instagram.com/abhay.verma.28"
+    },
+    {
+      "id": "coord-3",
+      "name": "Akshat Srivastava",
+      "designation": "Coordinator",
+      "category": "coordinator",
+      "department": "IT",
+      "image": "/logo.jpg",
+      "bio": "Documentation and administrative liaison coordinator.",
+      "order": 5,
+      "published": true
+    },
+    {
+      "id": "coord-4",
+      "name": "Anurag Shukla",
+      "designation": "Coordinator",
+      "category": "coordinator",
+      "department": "EE",
+      "image": "/team/anurag-shukla.webp",
+      "bio": "Official correspondence and event operations coordinator.",
+      "order": 6,
+      "published": true,
+      "instagram": "https://www.instagram.com/the_anurag_05"
+    },
+    {
+      "id": "coord-5",
+      "name": "Aman Kumar Singh",
+      "designation": "Coordinator",
+      "category": "coordinator",
+      "department": "EEE",
+      "image": "/team/aman-kumar-singh.webp",
+      "bio": "Logistics and departmental collaboration coordinator.",
+      "order": 7,
+      "published": true,
+      "linkedin": "https://www.linkedin.com/in/gangasagar5928",
+      "github": "https://github.com/gangasagar5928",
+      "instagram": "https://www.instagram.com/ganga_sagar5928"
+    },
+    {
+      "id": "coord-12",
+      "name": "Muskan Kumari",
+      "designation": "Coordinator",
+      "category": "coordinator",
+      "department": "PR & Outreach",
+      "image": "/team/muskan-kumari.webp",
+      "bio": "Student relations and media communication coordinator.",
+      "order": 8,
+      "published": true,
+      "instagram": "https://www.instagram.com/_musufun_?srtk=MWJleWR0eDRsZnhhOQ%3D%3D"
+    },
+    {
+      "id": "coord-6",
+      "name": "Archi Sharma",
+      "designation": "Coordinator",
+      "category": "coordinator",
+      "department": "IT",
+      "image": "/logo.jpg",
+      "bio": "Public engagement and communication coordinator.",
+      "order": 9,
+      "published": true
+    },
+    {
+      "id": "coord-7",
+      "name": "Bhakti Pandey",
+      "designation": "Coordinator",
+      "category": "coordinator",
+      "department": "IT",
+      "image": "/logo.jpg",
+      "bio": "Institutional records and reporting coordinator.",
+      "order": 10,
+      "published": true
+    },
+    {
+      "id": "coord-8",
+      "name": "Dhruv Jain",
+      "designation": "Coordinator",
+      "category": "coordinator",
+      "department": "CS AIML",
+      "image": "/team/dhruv-jain.webp",
+      "bio": "Outreach and media strategy coordinator.",
+      "order": 11,
+      "published": true,
+      "instagram": "https://www.instagram.com/dhruvjain_121"
+    },
+    {
+      "id": "coord-9",
+      "name": "Kartik Tyagi",
+      "designation": "Coordinator",
+      "category": "coordinator",
+      "department": "CS AIML",
+      "image": "/logo.jpg",
+      "bio": "Stakeholder coordination and approvals liaison.",
+      "order": 12,
+      "published": true
+    },
+    {
+      "id": "coord-10",
+      "name": "Piyush Saraswat",
+      "designation": "Coordinator",
+      "category": "coordinator",
+      "department": "CS AIML",
+      "image": "/team/piyush-saraswat.webp",
+      "bio": "Event coverage and post-activity reporting coordinator.",
+      "order": 13,
+      "published": true,
+      "instagram": "https://www.instagram.com/piyyush_06"
+    },
+    {
+      "id": "coord-11",
+      "name": "Shivprakash Pandey",
+      "designation": "Coordinator",
+      "category": "coordinator",
+      "department": "EE",
+      "image": "/logo.jpg",
+      "bio": "Administrative workflow and permissions coordinator.",
+      "order": 14,
+      "published": true
+    }
+  ],
+  "settings": {
+    "registrationStatus": "open",
+    "registrationUrl": "https://forms.google.com/scriptus-recruitment-2026",
+    "registrationHeading": "Become a Part of Scriptus",
+    "registrationDescription": "Interested in contributing to campus communication, event coordination and official club activities at GCET & GEI? Register your interest through our official form.",
+    "registrationButtonText": "Complete Registration Form",
+    "registrationDeadline": "Recruitment Active • Batch 2026",
+    "closedMessage": "Registrations are currently closed for this term. Stay tuned for future recruitment announcements.",
+    "comingSoonMessage": "The recruitment cycle for the upcoming academic year will open shortly. Prepare your credentials.",
+    "clubName": "Scriptus",
+    "collegeName": "Galgotias College of Engineering & Technology (GCET) • GEI",
+    "contactEmail": "Scriptus.gcet@gmail.com",
+    "location": "Student Activity Centre, GCET Campus, Knowledge Park II, Greater Noida, UP 201310",
+    "logoUrl": "/logo.jpg",
+    "instagramUrl": "https://instagram.com/scriptus_pr",
+    "linkedinUrl": "https://linkedin.com/company/scriptus-pr",
+    "twitterUrl": "https://twitter.com/scriptus_pr"
+  },
+  "logs": [
+    {
+      "id": "log-gcet-init",
+      "timestamp": "2026-10-28T01:45:00.000Z",
+      "user": "System Admin",
+      "action": "CONFIG_UPDATE",
+      "details": "Updated institutional identity to Galgotias College of Engineering & Technology (GCET) & Galgotias Educational Institutions (GEI) with updated departmental emails."
+    }
+  ]
+}
