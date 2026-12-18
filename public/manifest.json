@@ -1,0 +1,21 @@
+{
+  "name": "Scriptus — Public Relations Club | GCET • GEI",
+  "short_name": "Scriptus GCET",
+  "description": "Official Public Relations Club of Galgotias College of Engineering & Technology (GCET)",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050914",
+  "theme_color": "#050914",
+  "icons": [
+    {
+      "src": "/logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "/logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
