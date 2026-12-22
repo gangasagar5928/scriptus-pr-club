@@ -19,3 +19,7 @@ src/api_temp_backup/
 # Environment
 .env
 .env*.local
+
+# Rust build & static export
+rust/target/
+rust/out/
