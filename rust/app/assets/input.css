@@ -1,0 +1,75 @@
+@font-face {
+  font-family: "Newsreader";
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url("/fonts/newsreader.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/fonts/inter.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url("/fonts/jetbrains-mono.woff2") format("woff2");
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-newsreader: "Newsreader";
+  --font-inter: "Inter";
+  --font-jetbrains: "JetBrains Mono";
+  --background: #161513;
+  --foreground: #efe9de;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #c9a449;
+  color: #12110f;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #12110f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2c2925;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8a847a;
+}
+
+.hero-pen-mask {
+  mask-image: radial-gradient(ellipse 85% 85% at 72% 48%, #000 35%, transparent 92%);
+  -webkit-mask-image: radial-gradient(ellipse 85% 85% at 72% 48%, #000 35%, transparent 92%);
+}
