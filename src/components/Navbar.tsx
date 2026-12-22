@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname, useRouter } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { SiteSettings } from "@/types";
 import { scrollToSection, initCleanUrl } from "@/lib/scroll";
@@ -12,6 +13,8 @@ interface NavbarProps {
 }
 
 export default function Navbar({ settings }: NavbarProps) {
+  const pathname = usePathname();
+  const router = useRouter();
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -37,8 +40,12 @@ export default function Navbar({ settings }: NavbarProps) {
     targetId: string
   ) => {
     e.preventDefault();
-    scrollToSection(targetId);
     setMobileMenuOpen(false);
+    if (pathname !== "/") {
+      router.push(`/#${targetId}`);
+      return;
+    }
+    scrollToSection(targetId);
   };
 
   return (
