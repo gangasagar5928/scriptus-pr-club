@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+  <meta name="theme-color" content="#161513" />
+  <title>Terms &amp; Third-Party Disclosure | Scriptus PR Club — GCET</title>
+  <meta name="description" content="Terms of use and institutional third-party relationship disclosure for Scriptus — Student Public Relations Club (GCET • GEI)." />
+  <link rel="icon" href="/logo.jpg" />
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="canonical" href="{{ site_url }}/terms/" />
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <script defer src="/assets/app.js"></script>
+</head>
+<body class="min-h-screen bg-[#161513] text-[#efe9de] antialiased">
+  <main class="min-h-screen bg-[#161513] text-[#efe9de]">
+    {% include "partials/_navbar.html" %}
+
+    <div class="pt-28 pb-20 px-6 border-b border-[#efe9de]/[0.08]">
+      <div class="max-w-3xl mx-auto">
+        <a href="/" class="inline-flex items-center gap-2 text-[13px] text-[#aaa398] hover:text-[#efe9de] transition-colors mb-8">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+          <span>Back to home</span>
+        </a>
+
+        <div class="flex items-center gap-3 mb-3">
+          <span class="h-4 w-px bg-[#c9a449]" aria-hidden="true"></span>
+          <span class="font-mono text-[12px] text-[#d8b96a] tabular-nums">Disclosure · Effective January 1, 2027</span>
+        </div>
+
+        <h1 class="font-serif text-[36px] sm:text-[44px] leading-[1.1] tracking-[-0.02em] font-normal text-[#efe9de] mb-4">Terms &amp; Third-Party Disclosure</h1>
+        <p class="text-[15px] leading-[1.6] text-[#aaa398] mb-10">
+          Explicit disclosure of website ownership, institutional affiliation boundaries, and safe-browsing commitments.
+        </p>
+
+        <div class="space-y-4">
+          {% for item in items %}
+          <section class="bg-[#1c1a18] border border-[#efe9de]/[0.08] rounded-xl p-6">
+            <div class="flex items-baseline gap-3 mb-2">
+              <span class="font-mono text-[12px] text-[#d8b96a] tabular-nums">{{ item.code }}</span>
+              <h2 class="text-[17px] font-medium text-[#efe9de]">{{ item.title }}</h2>
+            </div>
+            {% for paragraph in item.paragraphs %}
+            <p class="text-[14px] leading-[1.65] text-[#aaa398]">{{ paragraph }}</p>
+            {% endfor %}
+          </section>
+          {% endfor %}
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-[#efe9de]/[0.08] flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-[13px] text-[#8a847a]">
+          <span>Last updated: December 22, 2026</span>
+          <a href="/privacy/" class="text-[#d8b96a] hover:text-[#efe9de] transition-colors">Read Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+
+    {% include "partials/_footer.html" %}
+  </main>
+</body>
+</html>

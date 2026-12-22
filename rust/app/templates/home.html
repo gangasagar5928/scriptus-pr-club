@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+  <meta name="theme-color" content="#161513" />
+  <title>Scriptus — Student Public Relations Club | GCET • GEI</title>
+  <meta name="description" content="Portfolio and official website of Scriptus — the autonomous student-led Public Relations Club of Galgotias College of Engineering &amp; Technology (GCET) and Galgotias Educational Institutions (GEI), Greater Noida. Showcasing campus communications, event coordination, student outreach, and club activities." />
+  <link rel="icon" href="/logo.jpg" />
+  <link rel="apple-touch-icon" href="/logo.jpg" />
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="canonical" href="{{ site_url }}/" />
+  <meta property="og:title" content="Scriptus — Public Relations Club | GCET • GEI" />
+  <meta property="og:description" content="Connecting People. Communicating Purpose. The official Public Relations Club of Galgotias College of Engineering &amp; Technology (GCET) and Galgotias Educational Institutions (GEI)." />
+  <meta property="og:url" content="{{ site_url }}" />
+  <meta property="og:site_name" content="Scriptus — GCET PR Club" />
+  <meta property="og:image" content="{{ site_url }}/logo.jpg" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Scriptus — Public Relations Club | GCET • GEI" />
+  <meta name="twitter:description" content="Connecting People. Communicating Purpose. Official Public Relations Club of Galgotias College of Engineering &amp; Technology (GCET)." />
+  <meta name="twitter:image" content="{{ site_url }}/logo.jpg" />
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <script type="application/ld+json">{{ json_ld|safe }}</script>
+  <script defer src="/assets/app.js"></script>
+</head>
+<body class="min-h-screen bg-[#161513] text-[#efe9de] antialiased">
+  <main class="relative min-h-screen bg-[#161513] text-[#efe9de] selection:bg-[#c9a449] selection:text-[#12110f]">
+    {% include "partials/_navbar.html" %}
+
+    <!-- HERO SECTION -->
+    <section class="relative pt-28 pb-20 lg:pt-36 lg:pb-28 px-6 border-b border-[#efe9de]/[0.08] overflow-hidden">
+      <div class="pointer-events-none absolute inset-0 overflow-hidden">
+        <div class="hero-pen-mask absolute right-0 top-0 h-full w-full lg:w-[62%] opacity-[0.22]">
+          <img src="/hero-pen.webp" alt="Fountain pen resting on cream stationery paper" class="w-full h-full object-cover object-center" />
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-r from-[#161513] via-[#161513]/80 to-transparent"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-[#161513] via-transparent to-[#161513]/60"></div>
+      </div>
+
+      <div class="relative z-10 max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7">
+          <div class="flex items-center gap-3 mb-6">
+            <span class="h-4 w-px bg-[#c9a449]" aria-hidden="true"></span>
+            <span class="font-mono text-[12px] text-[#aaa398] tracking-[0.01em]">Official PR Club · GCET &amp; GEI, Greater Noida</span>
+          </div>
+          <h1 class="font-serif text-[40px] sm:text-[52px] lg:text-[60px] leading-[1.04] tracking-[-0.025em] font-normal text-[#efe9de] mb-5">
+            Campus clearances and student outreach for GCET
+          </h1>
+          <p class="text-[17px] sm:text-[18px] leading-[1.6] text-[#aaa398] max-w-[34rem] mb-8">
+            Scriptus is the student-led Public Relations Club of Galgotias College of Engineering &amp; Technology. We coordinate faculty approvals, official notices, venue permits, and event records across campus.
+          </p>
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+            <button type="button" data-scroll-target="registration" class="h-11 px-5 rounded-lg text-[14px] font-medium text-[#12110f] bg-[#efe9de] hover:bg-white transition-colors duration-150 ease-unslop active:scale-[0.98] inline-flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a449] cursor-pointer">
+              <span>{% if content.primary_cta.is_empty() %}Join Scriptus{% else %}{{ content.primary_cta }}{% endif %}</span>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+            </button>
+            <button type="button" data-scroll-target="heads" class="h-11 px-5 rounded-lg text-[14px] font-medium text-[#efe9de] bg-[#262421] hover:bg-[#2f2c28] border border-[#efe9de]/[0.1] transition-colors duration-150 ease-unslop active:scale-[0.98] inline-flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a449] cursor-pointer">
+              <span>Meet our team</span>
+              <svg class="w-4 h-4 text-[#aaa398]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="bg-[#1c1a18]/95 border border-[#efe9de]/[0.09] rounded-2xl p-6 border-t-2 border-t-[#c9a449]">
+            <div class="flex items-start justify-between gap-4 pb-4 mb-4 border-b border-[#efe9de]/[0.08]">
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-full overflow-hidden border border-[#efe9de]/[0.14] bg-[#12110f] shrink-0">
+                  <img src="{% if settings.logo_url.is_empty() %}/logo.jpg{% else %}{{ settings.logo_url }}{% endif %}" alt="Scriptus seal" width="36" height="36" class="w-full h-full object-cover" />
+                </div>
+                <div>
+                  <div class="text-[14px] font-medium text-[#efe9de]">Clearance dossier</div>
+                  <div class="font-mono text-[12px] text-[#8a847a] tabular-nums">GCET · Student Activity Centre</div>
+                </div>
+              </div>
+              <span class="font-mono text-[12px] text-[#d8b96a] tabular-nums shrink-0 whitespace-nowrap">4 stages</span>
+            </div>
+
+            <div class="space-y-2">
+              <div class="flex items-center justify-between gap-3 px-3 py-2.5 rounded-lg bg-[#262421]/60 border border-[#efe9de]/[0.05]">
+                <div class="flex items-baseline gap-3 min-w-0">
+                  <span class="font-mono text-[12px] text-[#d8b96a] tabular-nums shrink-0">01</span>
+                  <div class="min-w-0"><div class="text-[13px] font-medium text-[#efe9de] truncate">Student club proposal</div><div class="text-[12px] text-[#8a847a] truncate">Event brief, budget &amp; venue slot</div></div>
+                </div>
+                <span class="font-mono text-[11px] text-[#aaa398] shrink-0 tabular-nums">Verified</span>
+              </div>
+              <div class="flex items-center justify-between gap-3 px-3 py-2.5 rounded-lg bg-[#262421]/60 border border-[#efe9de]/[0.05]">
+                <div class="flex items-baseline gap-3 min-w-0">
+                  <span class="font-mono text-[12px] text-[#d8b96a] tabular-nums shrink-0">02</span>
+                  <div class="min-w-0"><div class="text-[13px] font-medium text-[#efe9de] truncate">Departmental HOD</div><div class="text-[12px] text-[#8a847a] truncate">Academic schedule &amp; faculty endorsement</div></div>
+                </div>
+                <span class="font-mono text-[11px] text-[#aaa398] shrink-0 tabular-nums">Signed</span>
+              </div>
+              <div class="flex items-center justify-between gap-3 px-3 py-2.5 rounded-lg bg-[#262421]/60 border border-[#efe9de]/[0.05]">
+                <div class="flex items-baseline gap-3 min-w-0">
+                  <span class="font-mono text-[12px] text-[#d8b96a] tabular-nums shrink-0">03</span>
+                  <div class="min-w-0"><div class="text-[13px] font-medium text-[#efe9de] truncate">Dean Student Welfare</div><div class="text-[12px] text-[#8a847a] truncate">Auditorium, AV &amp; crowd protocol</div></div>
+                </div>
+                <span class="font-mono text-[11px] text-[#aaa398] shrink-0 tabular-nums">Cleared</span>
+              </div>
+              <div class="flex items-center justify-between gap-3 px-3 py-2.5 rounded-lg bg-[#262421]/60 border border-[#efe9de]/[0.05]">
+                <div class="flex items-baseline gap-3 min-w-0">
+                  <span class="font-mono text-[12px] text-[#d8b96a] tabular-nums shrink-0">04</span>
+                  <div class="min-w-0"><div class="text-[13px] font-medium text-[#efe9de] truncate">Post-event dossier</div><div class="text-[12px] text-[#8a847a] truncate">Attendance log, press brief &amp; archive</div></div>
+                </div>
+                <span class="font-mono text-[11px] text-[#aaa398] shrink-0 tabular-nums">Filed</span>
+              </div>
+            </div>
+
+            <div class="mt-4 pt-3 border-t border-[#efe9de]/[0.08] flex items-center justify-between text-[12px]">
+              <span class="text-[#8a847a]">Contact desk</span>
+              <span class="font-mono text-[#aaa398]">{% if settings.contact_email.is_empty() %}Scriptus.gcet@gmail.com{% else %}{{ settings.contact_email }}{% endif %}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01. WHAT WE DO SECTION -->
+    <section id="what-we-do" class="py-20 lg:py-24 px-6 border-b border-[#efe9de]/[0.08]">
+      <div class="max-w-6xl mx-auto">
+        <div class="max-w-2xl mb-12">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="h-4 w-px bg-[#c9a449]" aria-hidden="true"></span>
+            <span class="font-mono text-[12px] text-[#d8b96a] tabular-nums">01 · Mandate &amp; workflow</span>
+          </div>
+          <h2 class="font-serif text-[30px] sm:text-[36px] leading-[1.15] tracking-[-0.02em] font-normal text-[#efe9de] mb-3">
+            {% if content.about_subtitle.is_empty() %}What We Do{% else %}{{ content.about_subtitle }}{% endif %}
+          </h2>
+          <p class="text-[15px] leading-[1.6] text-[#aaa398]">
+            Scriptus connects student organizations, faculty mentors, and college administration across GCET and GEI. We manage formal event permissions, official circulars, documentation, and institutional representation
+          </p>
+        </div>
+
+        <div class="mb-16 bg-[#1c1a18] border border-[#efe9de]/[0.08] rounded-2xl p-6">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 pb-4 mb-6 border-b border-[#efe9de]/[0.08]">
+            <h3 class="text-[16px] font-medium text-[#efe9de]">How Scriptus connects campus stakeholders</h3>
+            <span class="font-mono text-[12px] text-[#8a847a]">Three-desk clearance path</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-stretch">
+            <div class="bg-[#161513] border border-[#efe9de]/[0.08] rounded-xl p-5 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div class="w-9 h-9 rounded-lg bg-[#262421] border border-[#efe9de]/[0.08] flex items-center justify-center">
+                    <svg class="w-4 h-4 text-[#aaa398]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  </div>
+                  <span class="font-mono text-[12px] text-[#8a847a] tabular-nums">Stage 01</span>
+                </div>
+                <h4 class="text-[15px] font-medium text-[#efe9de] mb-1.5">Students &amp; clubs</h4>
+                <p class="text-[13px] leading-[1.55] text-[#aaa398]">Event proposals, club fests, and cross-branch initiatives seeking formal clearance</p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-[#efe9de]/[0.06] flex items-center justify-between text-[12px] text-[#8a847a]">
+                <span>Proposals &amp; requisitions</span>
+                <svg class="w-3.5 h-3.5 hidden md:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </div>
+            </div>
+
+            <div class="bg-[#262421]/70 border border-[#efe9de]/[0.14] border-t-2 border-t-[#c9a449] rounded-xl p-5 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div class="w-9 h-9 rounded-lg bg-[#1c1a18] border border-[#c9a449]/40 flex items-center justify-center">
+                    <svg class="w-4 h-4 text-[#d8b96a]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+                  </div>
+                  <span class="font-mono text-[12px] text-[#d8b96a] tabular-nums">Central bridge</span>
+                </div>
+                <h4 class="text-[15px] font-medium text-[#efe9de] mb-1.5">Scriptus PR desk</h4>
+                <p class="text-[13px] leading-[1.55] text-[#aaa398]">Vetting documents, routing official correspondence, tracking approvals, and filing reports</p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-[#efe9de]/[0.08] flex items-center justify-between text-[12px] text-[#d8b96a]">
+                <span>Verification &amp; dispatch</span>
+                <svg class="w-3.5 h-3.5 hidden md:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </div>
+            </div>
+
+            <div class="bg-[#161513] border border-[#efe9de]/[0.08] rounded-xl p-5 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div class="w-9 h-9 rounded-lg bg-[#262421] border border-[#efe9de]/[0.08] flex items-center justify-center">
+                    <svg class="w-4 h-4 text-[#aaa398]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg>
+                  </div>
+                  <span class="font-mono text-[12px] text-[#8a847a] tabular-nums">Stage 03</span>
+                </div>
+                <h4 class="text-[15px] font-medium text-[#efe9de] mb-1.5">Faculty &amp; administration</h4>
+                <p class="text-[13px] leading-[1.55] text-[#aaa398]">HODs, deans, security, venue in-charges, and college directorate issuing formal sanctions</p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-[#efe9de]/[0.06] text-[12px] text-[#8a847a]">Signed sanctions &amp; governance</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-3 mb-6">
+            <div>
+              <h3 class="font-serif text-[24px] sm:text-[28px] leading-[1.2] tracking-[-0.015em] font-normal text-[#efe9de]">
+                {% if content.responsibilities_title.is_empty() %}Core responsibilities{% else %}{{ content.responsibilities_title }}{% endif %}
+              </h3>
+            </div>
+            <p class="text-[13px] text-[#8a847a] max-w-md">Select any operation to inspect stakeholders, workflow steps, and deliverables</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {% for resp in responsibilities %}
+            <button type="button" data-resp-trigger data-resp-json="{{ resp.detail_json }}" class="group text-left bg-[#1c1a18] hover:bg-[#22201d] border border-[#efe9de]/[0.08] hover:border-[#efe9de]/[0.18] rounded-xl p-6 transition-colors duration-150 ease-unslop focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a449] cursor-pointer flex flex-col justify-between {% if resp.is_lead %}md:col-span-2 border-l-2 border-l-[#c9a449]{% endif %}">
+              <div class="{% if resp.is_lead %}md:flex md:items-start md:justify-between md:gap-8{% endif %}">
+                <div class="flex-1">
+                  <div class="flex items-center justify-between gap-3 mb-4">
+                    <div class="flex items-center gap-3">
+                      <div data-resp-icon class="w-9 h-9 rounded-lg bg-[#262421] border border-[#efe9de]/[0.08] flex items-center justify-center shrink-0">
+                        {% if resp.icon == "ShieldCheck" %}
+                        <svg class="w-4 h-4 text-[#aaa398]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+                        {% else if resp.icon == "MessagesSquare" %}
+                        <svg class="w-4 h-4 text-[#aaa398]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/></svg>
+                        {% else if resp.icon == "FolderGit2" %}
+                        <svg class="w-4 h-4 text-[#aaa398]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v5"/><circle cx="13" cy="12" r="2"/><path d="M18 19c-2.8 0-5-2.2-5-5v8"/><circle cx="20" cy="19" r="2"/></svg>
+                        {% else if resp.icon == "ClipboardList" %}
+                        <svg class="w-4 h-4 text-[#aaa398]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg>
+                        {% else %}
+                        <svg class="w-4 h-4 text-[#aaa398]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg>
+                        {% endif %}
+                      </div>
+                      <span class="font-mono text-[12px] text-[#8a847a] tabular-nums">{{ resp.code }}</span>
+                    </div>
+                    {% if !resp.is_lead %}
+                    <svg class="w-4 h-4 text-[#8a847a] group-hover:text-[#efe9de] transition-colors duration-150" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                    {% endif %}
+                  </div>
+                  <h4 class="text-[17px] font-medium text-[#efe9de] mb-2">{{ resp.title }}</h4>
+                  <p class="text-[14px] leading-[1.6] text-[#aaa398] max-w-2xl">{{ resp.description }}</p>
+                </div>
+                {% if resp.is_lead %}
+                <div class="mt-4 md:mt-0 md:self-end shrink-0 flex items-center gap-2 text-[13px] font-medium text-[#d8b96a]">
+                  <span>View protocol</span>
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                </div>
+                {% endif %}
+              </div>
+              {% if !resp.is_lead %}
+              <div class="mt-5 pt-3 border-t border-[#efe9de]/[0.06] flex items-center justify-between text-[13px] text-[#8a847a] group-hover:text-[#efe9de] transition-colors duration-150">
+                <span>View protocol</span>
+                <span class="font-mono text-[12px] tabular-nums">{{ resp.deliverables_count }} deliverables</span>
+              </div>
+              {% endif %}
+            </button>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+
+      <!-- Protocol Detail Modal -->
+      <div id="protocol-modal" role="dialog" aria-modal="true" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-[#12110f]/85 backdrop-blur-sm">
+        <div class="relative w-full max-w-2xl bg-[#1c1a18] border border-[#efe9de]/[0.14] border-t-2 border-t-[#c9a449] rounded-2xl p-6 sm:p-8 max-h-[90vh] overflow-y-auto">
+          <button type="button" data-modal-close class="absolute top-5 right-5 w-9 h-9 rounded-lg bg-[#262421] hover:bg-[#302d29] border border-[#efe9de]/[0.08] text-[#aaa398] hover:text-[#efe9de] flex items-center justify-center transition-colors duration-150 cursor-pointer" aria-label="Close modal">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+          <div class="flex items-start gap-4 mb-6 pr-10">
+            <div id="protocol-modal-icon" class="w-10 h-10 rounded-lg bg-[#262421] border border-[#efe9de]/[0.08] flex items-center justify-center shrink-0"></div>
+            <div>
+              <div class="font-mono text-[12px] text-[#d8b96a] mb-1">Protocol specification</div>
+              <h3 id="protocol-modal-title" class="font-serif text-[26px] leading-[1.15] font-normal text-[#efe9de]"></h3>
+            </div>
+          </div>
+          <div class="space-y-6">
+            <div class="bg-[#161513] border border-[#efe9de]/[0.08] rounded-xl p-4">
+              <div class="text-[12px] font-medium text-[#8a847a] mb-1.5">Overview</div>
+              <p id="protocol-modal-overview" class="text-[14px] text-[#efe9de] leading-[1.6]"></p>
+            </div>
+            <div>
+              <div class="text-[12px] font-medium text-[#8a847a] mb-3">Core execution duties</div>
+              <ul id="protocol-modal-duties" class="space-y-2"></ul>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="bg-[#161513] border border-[#efe9de]/[0.08] p-4 rounded-xl">
+                <div class="text-[12px] font-medium text-[#8a847a] mb-2.5">Primary stakeholders</div>
+                <div id="protocol-modal-stakeholders" class="flex flex-wrap gap-1.5"></div>
+              </div>
+              <div class="bg-[#161513] border border-[#efe9de]/[0.08] p-4 rounded-xl">
+                <div class="text-[12px] font-medium text-[#8a847a] mb-2.5">Official deliverables</div>
+                <div id="protocol-modal-deliverables" class="flex flex-wrap gap-1.5"></div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-6 pt-4 border-t border-[#efe9de]/[0.08] flex items-center justify-between">
+            <span class="font-mono text-[12px] text-[#8a847a]">Scriptus PR Protocol · GCET &amp; GEI</span>
+            <button type="button" data-modal-close class="h-9 px-4 rounded-lg text-[13px] font-medium bg-[#efe9de] text-[#12110f] hover:bg-white transition-colors duration-150 cursor-pointer">Close</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. CLUB HEADS & 03. COORDINATORS -->
+    <section id="heads" class="py-20 lg:py-24 px-6 border-b border-[#efe9de]/[0.08]">
+      <div class="max-w-6xl mx-auto">
+        <div class="mb-20">
+          <div class="max-w-2xl mb-10">
+            <div class="flex items-center gap-3 mb-3">
+              <span class="h-4 w-px bg-[#c9a449]" aria-hidden="true"></span>
+              <span class="font-mono text-[12px] text-[#d8b96a] tabular-nums">02 · Leadership</span>
+            </div>
+            <h2 class="font-serif text-[30px] sm:text-[36px] leading-[1.15] tracking-[-0.02em] font-normal text-[#efe9de] mb-3">Club Heads</h2>
+            <p class="text-[15px] leading-[1.6] text-[#aaa398]">Guiding institutional communication, administrative liaison, and campus outreach</p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            {% for head in heads %}
+            <div class="bg-[#1c1a18] border border-[#efe9de]/[0.08] border-l-2 border-l-[#c9a449] rounded-2xl p-6 flex flex-col sm:flex-row gap-6 items-start">
+              <div class="relative w-36 sm:w-40 aspect-[4/5] rounded-xl overflow-hidden border border-[#efe9de]/[0.08] bg-[#141311] shrink-0">
+                <img src="{% if head.image.is_empty() %}/logo.jpg{% else %}{{ head.image }}{% endif %}" alt="{{ head.name }}" width="400" height="500" class="w-full h-full object-cover object-top" />
+                <div class="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#141311]/90 via-[#141311]/30 to-transparent pointer-events-none"></div>
+              </div>
+              <div class="flex-1 flex flex-col justify-between self-stretch min-w-0">
+                <div>
+                  <div class="flex items-center gap-2 mb-2">
+                    <span class="font-mono text-[12px] text-[#d8b96a]">{% if head.designation.is_empty() %}Club Head{% else %}{{ head.designation }}{% endif %}</span>
+                    <span class="text-[#8a847a]">·</span>
+                    <span class="font-mono text-[12px] text-[#8a847a]">{% if head.department.is_empty() %}Core Leadership{% else %}{{ head.department }}{% endif %}</span>
+                  </div>
+                  <h3 class="font-serif text-[24px] leading-[1.2] font-normal text-[#efe9de] mb-3">{{ head.name }}</h3>
+                  {% if !head.bio.is_empty() %}
+                  <p class="text-[14px] leading-[1.6] text-[#aaa398]">{{ head.bio }}</p>
+                  {% endif %}
+                </div>
+                <div class="pt-4 mt-5 border-t border-[#efe9de]/[0.08] flex items-center justify-between">
+                  <span class="font-mono text-[12px] text-[#8a847a]">Scriptus PR</span>
+                  <div class="flex items-center gap-1">
+                    {% if !head.instagram.is_empty() %}<a href="{{ head.instagram }}" target="_blank" rel="noreferrer" class="w-8 h-8 rounded-lg flex items-center justify-center text-[#8a847a] hover:text-[#efe9de] hover:bg-[#262421] transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a449]" title="Instagram" aria-label="{{ head.name }} on Instagram"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>{% endif %}
+                    {% if !head.linkedin.is_empty() %}<a href="{{ head.linkedin }}" target="_blank" rel="noreferrer" class="w-8 h-8 rounded-lg flex items-center justify-center text-[#8a847a] hover:text-[#efe9de] hover:bg-[#262421] transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a449]" title="LinkedIn" aria-label="{{ head.name }} on LinkedIn"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>{% endif %}
+                    {% if !head.github.is_empty() %}<a href="{{ head.github }}" target="_blank" rel="noreferrer" class="w-8 h-8 rounded-lg flex items-center justify-center text-[#8a847a] hover:text-[#efe9de] hover:bg-[#262421] transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a449]" title="GitHub" aria-label="{{ head.name }} on GitHub"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></a>{% endif %}
+                    {% if !head.twitter.is_empty() %}<a href="{{ head.twitter }}" target="_blank" rel="noreferrer" class="w-8 h-8 rounded-lg flex items-center justify-center text-[#8a847a] hover:text-[#efe9de] hover:bg-[#262421] transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a449]" title="Twitter" aria-label="{{ head.name }} on Twitter"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>{% endif %}
+                    {% if !head.email.is_empty() %}<a href="mailto:{{ head.email }}" class="w-8 h-8 rounded-lg flex items-center justify-center text-[#8a847a] hover:text-[#efe9de] hover:bg-[#262421] transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a449]" title="Email" aria-label="Email {{ head.name }}"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>{% endif %}
+                  </div>
+                </div>
+              </div>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+
+        <div id="coordinators">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-10">
+            <div class="max-w-xl">
+              <div class="flex items-center gap-3 mb-3">
+                <span class="h-4 w-px bg-[#c9a449]" aria-hidden="true"></span>
+                <span class="font-mono text-[12px] text-[#d8b96a] tabular-nums">03 · Team · {{ coordinator_count }} coordinators</span>
+              </div>
+              <h2 class="font-serif text-[30px] sm:text-[36px] leading-[1.15] tracking-[-0.02em] font-normal text-[#efe9de] mb-2">Club Coordinators</h2>
+              <p class="text-[15px] leading-[1.6] text-[#aaa398]">Managing documentation, student correspondence, and campus event coordination</p>
+            </div>
+            <div class="relative w-full sm:w-64 shrink-0">
+              <svg class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-[#8a847a] pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input id="coord-search" type="text" placeholder="Search" aria-label="Search coordinators" class="w-full h-10 pl-9 pr-3 rounded-lg bg-[#1c1a18] border border-[#efe9de]/[0.08] text-[14px] text-[#efe9de] placeholder-[#8a847a] focus:outline-none focus:border-[#c9a449] transition-colors duration-150" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+            {% for coord in coordinators %}
+            <div data-coord-card data-search="{{ coord.search_key }}" class="bg-[#1c1a18] border border-[#efe9de]/[0.08] hover:border-[#efe9de]/[0.18] rounded-xl p-4 transition-colors duration-150 ease-unslop flex flex-col justify-between">
+              <div>
+                <div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden border border-[#efe9de]/[0.06] bg-[#141311] mb-3">
+                  {% if coord.has_photo %}
+                  <img src="{{ coord.image }}" alt="{{ coord.name }}" width="400" height="500" class="w-full h-full object-cover object-top" />
+                  <div class="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#141311]/90 via-[#141311]/30 to-transparent pointer-events-none"></div>
+                  {% else %}
+                  <div class="w-full h-full bg-[#161513] flex flex-col items-center justify-center p-4">
+                    <div class="w-14 h-14 rounded-full border border-[#efe9de]/[0.12] bg-[#1c1a18] flex items-center justify-center font-serif text-[20px] text-[#efe9de] mb-2">{{ coord.initials }}</div>
+                    <span class="font-mono text-[11px] text-[#8a847a]">{% if coord.department.is_empty() %}Coordinator{% else %}{{ coord.department }}{% endif %}</span>
+                  </div>
+                  {% endif %}
+                </div>
+                <div class="flex items-baseline justify-between gap-2 mb-1">
+                  <h4 class="text-[15px] font-medium text-[#efe9de] truncate">{{ coord.name }}</h4>
+                </div>
+                <div class="font-mono text-[12px] text-[#8a847a] mb-2">
+                  {% if coord.designation.is_empty() %}Coordinator{% else %}{{ coord.designation }}{% endif %} · {% if coord.department.is_empty() %}GCET{% else %}{{ coord.department }}{% endif %}
+                </div>
+                {% if !coord.bio.is_empty() %}
+                <p class="text-[13px] text-[#aaa398] leading-[1.5] line-clamp-2">{{ coord.bio }}</p>
+                {% endif %}
+              </div>
+              <div class="pt-3 mt-4 border-t border-[#efe9de]/[0.06] flex items-center justify-between">
+                <span class="font-mono text-[11px] text-[#8a847a]">Scriptus</span>
+                <div class="flex items-center gap-1">
+                  {% if !coord.instagram.is_empty() %}<a href="{{ coord.instagram }}" target="_blank" rel="noreferrer" class="w-8 h-8 rounded-lg flex items-center justify-center text-[#8a847a] hover:text-[#efe9de] hover:bg-[#262421] transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a449]" title="Instagram" aria-label="{{ coord.name }} on Instagram"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>{% endif %}
+                  {% if !coord.linkedin.is_empty() %}<a href="{{ coord.linkedin }}" target="_blank" rel="noreferrer" class="w-8 h-8 rounded-lg flex items-center justify-center text-[#8a847a] hover:text-[#efe9de] hover:bg-[#262421] transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a449]" title="LinkedIn" aria-label="{{ coord.name }} on LinkedIn"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>{% endif %}
+                  {% if !coord.github.is_empty() %}<a href="{{ coord.github }}" target="_blank" rel="noreferrer" class="w-8 h-8 rounded-lg flex items-center justify-center text-[#8a847a] hover:text-[#efe9de] hover:bg-[#262421] transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a449]" title="GitHub" aria-label="{{ coord.name }} on GitHub"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></a>{% endif %}
+                  {% if !coord.twitter.is_empty() %}<a href="{{ coord.twitter }}" target="_blank" rel="noreferrer" class="w-8 h-8 rounded-lg flex items-center justify-center text-[#8a847a] hover:text-[#efe9de] hover:bg-[#262421] transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a449]" title="Twitter" aria-label="{{ coord.name }} on Twitter"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>{% endif %}
+                  {% if !coord.email.is_empty() %}<a href="mailto:{{ coord.email }}" class="w-8 h-8 rounded-lg flex items-center justify-center text-[#8a847a] hover:text-[#efe9de] hover:bg-[#262421] transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a449]" title="Email" aria-label="Email {{ coord.name }}"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>{% endif %}
+                </div>
+              </div>
+            </div>
+            {% endfor %}
+          </div>
+
+          <div id="coord-empty" class="hidden text-center py-12 bg-[#1c1a18] border border-[#efe9de]/[0.08] rounded-xl">
+            <p class="text-[14px] text-[#8a847a]">No coordinators match "<span id="coord-empty-term"></span>"</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. REGISTRATION SECTION -->
+    <section id="registration" class="py-20 lg:py-24 px-6 border-b border-[#efe9de]/[0.08]">
+      <div class="max-w-6xl mx-auto">
+        <div class="bg-[#1c1a18] border border-[#efe9de]/[0.08] border-l-2 border-l-[#c9a449] rounded-2xl p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-7">
+            <div class="flex items-center gap-3 mb-4">
+              <span class="h-4 w-px bg-[#c9a449]" aria-hidden="true"></span>
+              <span class="font-mono text-[12px] text-[#d8b96a] tabular-nums">04 · Recruitment</span>
+              <span class="text-[#8a847a]">·</span>
+              {% if registration_status == "open" %}
+              <span class="inline-flex items-center gap-2 font-mono text-[12px] text-[#4cc38a]"><span class="w-1.5 h-1.5 rounded-full bg-[#4cc38a]"></span><span>{% if settings.registration_deadline.is_empty() %}Registrations open{% else %}{{ settings.registration_deadline }}{% endif %}</span></span>
+              {% else if registration_status == "closed" %}
+              <span class="inline-flex items-center gap-2 font-mono text-[12px] text-[#e5484d]"><span class="w-1.5 h-1.5 rounded-full bg-[#e5484d]"></span><span>Registrations closed</span></span>
+              {% else %}
+              <span class="inline-flex items-center gap-2 font-mono text-[12px] text-[#d8b96a]"><span class="w-1.5 h-1.5 rounded-full bg-[#d8b96a]"></span><span>Opening soon</span></span>
+              {% endif %}
+            </div>
+
+            <h2 class="font-serif text-[30px] sm:text-[36px] leading-[1.15] tracking-[-0.02em] font-normal text-[#efe9de] mb-3">
+              {% if settings.registration_heading.is_empty() %}Become a part of Scriptus{% else %}{{ settings.registration_heading }}{% endif %}
+            </h2>
+            <p class="text-[15px] leading-[1.6] text-[#aaa398] max-w-xl mb-8">
+              {% if settings.registration_description.is_empty() %}Interested in contributing to campus communication, event coordination, and official club activities at GCET and GEI? Submit your interest through our official registration form.{% else %}{{ settings.registration_description }}{% endif %}
+            </p>
+
+            {% if registration_status == "open" %}
+            <div>
+              <a href="{% if settings.registration_url.is_empty() %}https://forms.google.com{% else %}{{ settings.registration_url }}{% endif %}" target="_blank" rel="noopener noreferrer external" class="h-11 px-5 rounded-lg text-[14px] font-medium text-[#12110f] bg-[#efe9de] hover:bg-white transition-colors duration-150 ease-unslop active:scale-[0.98] inline-flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a449]">
+                <span>{% if settings.registration_button_text.is_empty() %}Complete registration form{% else %}{{ settings.registration_button_text }}{% endif %}</span>
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+              </a>
+              <p class="text-[12px] text-[#8a847a] mt-3">
+                Opens external form on a third-party platform · <a href="/privacy/" class="text-[#aaa398] hover:text-[#efe9de] underline underline-offset-2 transition-colors">Privacy policy</a>
+              </p>
+            </div>
+            {% else if registration_status == "closed" %}
+            <div class="bg-[#161513] border border-[#efe9de]/[0.08] rounded-xl p-5 max-w-lg">
+              <p class="text-[14px] text-[#aaa398] leading-[1.6]">{% if settings.closed_message.is_empty() %}Registrations are currently closed for this term. Follow club announcements for upcoming cycles.{% else %}{{ settings.closed_message }}{% endif %}</p>
+              {% if !settings.contact_email.is_empty() %}
+              <a href="mailto:{{ settings.contact_email }}" class="mt-3 inline-block font-mono text-[12px] text-[#d8b96a] hover:text-[#efe9de] transition-colors">{{ settings.contact_email }}</a>
+              {% endif %}
+            </div>
+            {% else %}
+            <div class="bg-[#161513] border border-[#efe9de]/[0.08] rounded-xl p-5 max-w-lg">
+              <p class="text-[14px] text-[#aaa398] leading-[1.6]">{% if settings.coming_soon_message.is_empty() %}The recruitment cycle for the upcoming academic year will open shortly.{% else %}{{ settings.coming_soon_message }}{% endif %}</p>
+            </div>
+            {% endif %}
+          </div>
+
+          <div class="lg:col-span-5 space-y-3">
+            <div class="bg-[#161513] border border-[#efe9de]/[0.06] rounded-xl p-4 flex items-start gap-3">
+              <span class="font-mono text-[12px] text-[#d8b96a] tabular-nums mt-0.5 shrink-0">01</span>
+              <div><h3 class="text-[14px] font-medium text-[#efe9de] mb-1">Administrative insight</h3><p class="text-[13px] text-[#aaa398] leading-[1.5]">Learn how official college clearances, venue requests, and faculty approvals move through campus offices</p></div>
+            </div>
+            <div class="bg-[#161513] border border-[#efe9de]/[0.06] rounded-xl p-4 flex items-start gap-3">
+              <span class="font-mono text-[12px] text-[#d8b96a] tabular-nums mt-0.5 shrink-0">02</span>
+              <div><h3 class="text-[14px] font-medium text-[#efe9de] mb-1">Campus-wide network</h3><p class="text-[13px] text-[#aaa398] leading-[1.5]">Work alongside student societies, branch coordinators, faculty mentors, and academic leadership</p></div>
+            </div>
+            <div class="bg-[#161513] border border-[#efe9de]/[0.06] rounded-xl p-4 flex items-start gap-3">
+              <span class="font-mono text-[12px] text-[#d8b96a] tabular-nums mt-0.5 shrink-0">03</span>
+              <div><h3 class="text-[14px] font-medium text-[#efe9de] mb-1">Documented portfolio</h3><p class="text-[13px] text-[#aaa398] leading-[1.5]">Build verifiable event reporting experience, formal correspondence records, and PR tenure credit</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {% include "partials/_footer.html" %}
+  </main>
+</body>
+</html>

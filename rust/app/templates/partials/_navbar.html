@@ -1,0 +1,43 @@
+<header id="site-header" class="fixed top-0 left-0 right-0 z-50 h-16 transition-colors duration-150 ease-unslop bg-[#161513]/80 backdrop-blur-sm border-b border-[#efe9de]/[0.04]">
+  <div class="max-w-6xl mx-auto h-full px-6 flex items-center justify-between gap-6">
+    <a href="/" class="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a449] rounded-md">
+      <div class="w-8 h-8 rounded-full overflow-hidden border border-[#efe9de]/[0.14] bg-[#1c1a18] shrink-0">
+        <img src="{% if settings.logo_url.is_empty() %}/logo.jpg{% else %}{{ settings.logo_url }}{% endif %}" alt="Scriptus emblem" width="32" height="32" class="w-full h-full object-cover" />
+      </div>
+      <div class="flex items-baseline gap-2">
+        <span class="font-sans text-[17px] font-medium tracking-[-0.01em] text-[#efe9de]">
+          {% if settings.club_name.is_empty() %}Scriptus{% else %}{{ settings.club_name }}{% endif %}
+        </span>
+        <span class="hidden sm:inline font-mono text-[12px] text-[#8a847a] tabular-nums">GCET</span>
+      </div>
+    </a>
+
+    <nav class="hidden md:flex items-center gap-1">
+      <button type="button" data-scroll-target="what-we-do" class="h-9 px-3 rounded-lg text-[14px] font-normal text-[#aaa398] hover:text-[#efe9de] hover:bg-[#262421] transition-colors duration-150 ease-unslop focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a449] cursor-pointer">Mandate</button>
+      <button type="button" data-scroll-target="heads" class="h-9 px-3 rounded-lg text-[14px] font-normal text-[#aaa398] hover:text-[#efe9de] hover:bg-[#262421] transition-colors duration-150 ease-unslop focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a449] cursor-pointer">Club heads</button>
+      <button type="button" data-scroll-target="coordinators" class="h-9 px-3 rounded-lg text-[14px] font-normal text-[#aaa398] hover:text-[#efe9de] hover:bg-[#262421] transition-colors duration-150 ease-unslop focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a449] cursor-pointer">Coordinators</button>
+      <button type="button" data-scroll-target="registration" class="h-9 px-3 rounded-lg text-[14px] font-normal text-[#aaa398] hover:text-[#efe9de] hover:bg-[#262421] transition-colors duration-150 ease-unslop focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a449] cursor-pointer">Registration</button>
+    </nav>
+
+    <div class="hidden md:flex items-center">
+      <button type="button" data-scroll-target="registration" class="h-9 px-4 rounded-lg text-[14px] font-medium text-[#12110f] bg-[#efe9de] hover:bg-white transition-colors duration-150 ease-unslop active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a449] cursor-pointer">Join Scriptus</button>
+    </div>
+
+    <button id="mobile-menu-toggle" type="button" class="md:hidden w-9 h-9 rounded-lg flex items-center justify-center text-[#aaa398] hover:text-[#efe9de] hover:bg-[#262421] transition-colors duration-150 ease-unslop" aria-label="Toggle navigation menu">
+      <svg id="mobile-icon-open" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      <svg id="mobile-icon-close" class="w-4 h-4 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+  </div>
+
+  <div id="mobile-drawer" class="hidden md:hidden bg-[#12110f] border-b border-[#efe9de]/[0.08] px-6 py-4 space-y-2">
+    <nav class="flex flex-col gap-1">
+      <button type="button" data-scroll-target="what-we-do" class="h-10 px-3 rounded-lg text-left text-[14px] text-[#aaa398] hover:text-[#efe9de] hover:bg-[#262421] transition-colors duration-150 ease-unslop cursor-pointer">Mandate</button>
+      <button type="button" data-scroll-target="heads" class="h-10 px-3 rounded-lg text-left text-[14px] text-[#aaa398] hover:text-[#efe9de] hover:bg-[#262421] transition-colors duration-150 ease-unslop cursor-pointer">Club heads</button>
+      <button type="button" data-scroll-target="coordinators" class="h-10 px-3 rounded-lg text-left text-[14px] text-[#aaa398] hover:text-[#efe9de] hover:bg-[#262421] transition-colors duration-150 ease-unslop cursor-pointer">Coordinators</button>
+      <button type="button" data-scroll-target="registration" class="h-10 px-3 rounded-lg text-left text-[14px] text-[#aaa398] hover:text-[#efe9de] hover:bg-[#262421] transition-colors duration-150 ease-unslop cursor-pointer">Registration</button>
+    </nav>
+    <div class="pt-3 border-t border-[#efe9de]/[0.08]">
+      <button type="button" data-scroll-target="registration" class="w-full h-10 px-4 rounded-lg text-[14px] font-medium text-[#12110f] bg-[#efe9de] hover:bg-white transition-colors duration-150 ease-unslop cursor-pointer">Join Scriptus</button>
+    </div>
+  </div>
+</header>
