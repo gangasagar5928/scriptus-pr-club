@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Scriptus Admin | {{ active_section }}</title>
+  <link rel="icon" href="/logo.jpg" />
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body class="min-h-screen bg-[#161513] text-[#efe9de] antialiased flex flex-col md:flex-row">
+  <aside class="w-full md:w-64 bg-[#12110f] border-b md:border-b-0 md:border-r border-[#efe9de]/[0.08] shrink-0 flex flex-col justify-between">
+    <div>
+      <div class="p-6 border-b border-[#efe9de]/[0.08] flex items-center gap-3">
+        <img src="/logo.jpg" alt="Scriptus Logo" class="w-9 h-9 rounded-full object-cover border border-[#c9a449]/40" />
+        <div>
+          <span class="font-serif text-lg text-[#efe9de] block">SCRIPTUS</span>
+          <span class="font-mono text-[10px] uppercase tracking-widest text-[#d8b96a] block">Rust Admin Control</span>
+        </div>
+      </div>
+      <nav class="p-4 space-y-1.5 text-xs font-medium uppercase tracking-wider">
+        <a href="/admin" class="block px-3.5 py-2.5 rounded-lg {% if active_section == "overview" %}bg-[#c9a449] text-[#12110f]{% else %}text-[#aaa398] hover:text-[#efe9de] hover:bg-[#1c1a18]{% endif %}">Overview</a>
+        <a href="/admin/content" class="block px-3.5 py-2.5 rounded-lg {% if active_section == "content" %}bg-[#c9a449] text-[#12110f]{% else %}text-[#aaa398] hover:text-[#efe9de] hover:bg-[#1c1a18]{% endif %}">Content</a>
+        <a href="/admin/team" class="block px-3.5 py-2.5 rounded-lg {% if active_section == "team" %}bg-[#c9a449] text-[#12110f]{% else %}text-[#aaa398] hover:text-[#efe9de] hover:bg-[#1c1a18]{% endif %}">Team Roster</a>
+        <a href="/admin/registration" class="block px-3.5 py-2.5 rounded-lg {% if active_section == "registration" %}bg-[#c9a449] text-[#12110f]{% else %}text-[#aaa398] hover:text-[#efe9de] hover:bg-[#1c1a18]{% endif %}">Registration</a>
+        <a href="/admin/branding" class="block px-3.5 py-2.5 rounded-lg {% if active_section == "branding" %}bg-[#c9a449] text-[#12110f]{% else %}text-[#aaa398] hover:text-[#efe9de] hover:bg-[#1c1a18]{% endif %}">Branding</a>
+      </nav>
+    </div>
+    <div class="p-4 border-t border-[#efe9de]/[0.08] space-y-2">
+      <a href="/" target="_blank" class="block px-3.5 py-2 rounded-lg text-xs text-[#aaa398] hover:text-[#efe9de] border border-[#efe9de]/[0.08]">Open Live Site ↗</a>
+      <button id="logout-btn" type="button" class="w-full text-left px-3.5 py-2 rounded-lg text-xs text-rose-300 hover:bg-rose-950/40 cursor-pointer">Log Out</button>
+    </div>
+  </aside>
+
+  <main class="flex-1 min-w-0 p-6 lg:p-10 overflow-y-auto">
+    <div class="max-w-5xl mx-auto space-y-8">
+      <div class="pb-5 border-b border-[#efe9de]/[0.08] flex items-center justify-between">
+        <div>
+          <span class="font-mono text-xs uppercase text-[#d8b96a]">System Control Panel</span>
+          <h1 class="font-serif text-3xl text-[#efe9de] mt-1">Dashboard · {{ active_section }}</h1>
+        </div>
+        <span class="font-mono text-xs text-[#8a847a]">Backend: Rust Axum</span>
+      </div>
+
+      {% if active_section == "overview" %}
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-[#1c1a18] border border-[#efe9de]/[0.08] rounded-xl p-5">
+          <div class="text-xs text-[#8a847a] uppercase mb-2">Registration</div>
+          <div class="text-xl font-bold {{ status_badge_class }}">{{ status_label }}</div>
+        </div>
+        <div class="bg-[#1c1a18] border border-[#efe9de]/[0.08] rounded-xl p-5">
+          <div class="text-xs text-[#8a847a] uppercase mb-2">Team Roster</div>
+          <div class="text-2xl font-bold text-[#efe9de]">{{ total_members }}</div>
+          <div class="text-xs text-[#8a847a] mt-1">{{ heads_count }} Heads, {{ coordinators_count }} Coords ({{ published_count }} live)</div>
+        </div>
+        <div class="bg-[#1c1a18] border border-[#efe9de]/[0.08] rounded-xl p-5">
+          <div class="text-xs text-[#8a847a] uppercase mb-2">Responsibilities</div>
+          <div class="text-2xl font-bold text-[#efe9de]">{{ responsibilities_count }}</div>
+          <div class="text-xs text-[#8a847a] mt-1">{{ stats_count }} configured metrics</div>
+        </div>
+        <div class="bg-[#1c1a18] border border-[#efe9de]/[0.08] rounded-xl p-5">
+          <div class="text-xs text-[#8a847a] uppercase mb-2">Storage Health</div>
+          <div class="text-sm font-medium text-emerald-400">Persistent JSON DB</div>
+          <div class="text-xs text-[#8a847a] mt-1">src/data/db.json</div>
+        </div>
+      </div>
+
+      <div class="bg-[#1c1a18] border border-[#efe9de]/[0.08] rounded-xl p-6">
+        <h2 class="font-serif text-lg text-[#efe9de] mb-4">Recent Change History</h2>
+        <div class="divide-y divide-[#efe9de]/[0.06]">
+          {% for log in logs %}
+          <div class="py-3 flex items-start justify-between text-xs gap-4">
+            <div>
+              <span class="font-mono text-[10px] uppercase text-[#d8b96a] bg-[#c9a449]/10 px-2 py-0.5 rounded">{{ log.action }}</span>
+              <span class="text-[#8a847a] ml-2">{{ log.user }}</span>
+              <p class="text-[#aaa398] mt-1">{{ log.details }}</p>
+            </div>
+            <span class="font-mono text-[11px] text-[#8a847a] whitespace-nowrap">{{ log.timestamp }}</span>
+          </div>
+          {% endfor %}
+          {% if logs.is_empty() %}
+          <div class="py-4 text-center text-xs text-[#8a847a]">No audit logs recorded yet.</div>
+          {% endif %}
+        </div>
+      </div>
+      {% else %}
+      <div class="bg-[#1c1a18] border border-[#efe9de]/[0.08] rounded-xl p-6 space-y-4">
+        <div class="flex items-center justify-between">
+          <h2 class="font-serif text-lg text-[#efe9de]">Direct JSON Editor (`{{ active_section }}`)</h2>
+          <button id="save-json-btn" type="button" class="h-9 px-4 rounded-lg text-xs font-medium text-[#12110f] bg-[#efe9de] hover:bg-white cursor-pointer">Save Changes</button>
+        </div>
+        <div id="admin-status" class="hidden p-3 rounded-lg text-xs"></div>
+        <textarea id="json-editor" rows="20" class="w-full p-4 rounded-lg bg-[#12110f] border border-[#efe9de]/[0.12] font-mono text-xs text-[#efe9de] focus:outline-none focus:border-[#c9a449]">{{ db_json }}</textarea>
+      </div>
+      {% endif %}
+    </div>
+  </main>
+
+  <script>
+    const logoutBtn = document.getElementById("logout-btn");
+    if (logoutBtn) {
+      logoutBtn.addEventListener("click", async () => {
+        await fetch("/api/auth/logout", { method: "POST" });
+        window.location.href = "/login";
+      });
+    }
+    const saveBtn = document.getElementById("save-json-btn");
+    const editor = document.getElementById("json-editor");
+    const statusEl = document.getElementById("admin-status");
+    if (saveBtn && editor) {
+      const section = "{{ active_section }}";
+      try {
+        const parsed = JSON.parse(editor.value);
+        if (section === "content") editor.value = JSON.stringify(parsed.content, null, 2);
+        else if (section === "registration" || section === "branding") editor.value = JSON.stringify(parsed.settings, null, 2);
+        else if (section === "team") editor.value = JSON.stringify(parsed.members, null, 2);
+      } catch (_) {}
+
+      saveBtn.addEventListener("click", async () => {
+        statusEl.classList.add("hidden");
+        try {
+          const body = JSON.parse(editor.value);
+          let endpoint = "/api/content";
+          let payload = body;
+          if (section === "registration" || section === "branding") endpoint = "/api/settings";
+          else if (section === "team") {
+            endpoint = "/api/team";
+            const map = {};
+            body.forEach((m, idx) => { map[m.id] = idx + 1; });
+            payload = { action: "reorder", orderMap: map };
+          }
+          const res = await fetch(endpoint, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+          });
+          statusEl.textContent = res.ok ? "Saved successfully." : "Save failed.";
+          statusEl.className = "p-3 rounded-lg text-xs " + (res.ok ? "bg-emerald-950/60 text-emerald-300" : "bg-rose-950/60 text-rose-300");
+        } catch (err) {
+          statusEl.textContent = err.message;
+          statusEl.className = "p-3 rounded-lg text-xs bg-rose-950/60 text-rose-300";
+        }
+      });
+    }
+  </script>
+</body>
+</html>
