@@ -2,6 +2,8 @@
 
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
+import { usePathname, useRouter } from "next/navigation";
 import { Mail, MapPin, ArrowUp, Instagram, Linkedin, Twitter } from "lucide-react";
 import { SiteSettings } from "@/types";
 import { scrollToSection } from "@/lib/scroll";
@@ -11,8 +13,19 @@ interface FooterProps {
 }
 
 export default function Footer({ settings }: FooterProps) {
+  const pathname = usePathname();
+  const router = useRouter();
+
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  const navigateSection = (id: string) => {
+    if (pathname !== "/") {
+      router.push(`/#${id}`);
+      return;
+    }
+    scrollToSection(id);
   };
 
   return (
@@ -73,7 +86,7 @@ export default function Footer({ settings }: FooterProps) {
               <li>
                 <button
                   type="button"
-                  onClick={() => scrollToSection("about")}
+                  onClick={() => navigateSection("about")}
                   className="text-[#aaa398] hover:text-[#efe9de] transition-colors cursor-pointer text-left"
                 >
                   What we do
@@ -82,7 +95,7 @@ export default function Footer({ settings }: FooterProps) {
               <li>
                 <button
                   type="button"
-                  onClick={() => scrollToSection("heads")}
+                  onClick={() => navigateSection("heads")}
                   className="text-[#aaa398] hover:text-[#efe9de] transition-colors cursor-pointer text-left"
                 >
                   Club heads
@@ -91,7 +104,7 @@ export default function Footer({ settings }: FooterProps) {
               <li>
                 <button
                   type="button"
-                  onClick={() => scrollToSection("coordinators")}
+                  onClick={() => navigateSection("coordinators")}
                   className="text-[#aaa398] hover:text-[#efe9de] transition-colors cursor-pointer text-left"
                 >
                   Coordinators
@@ -100,7 +113,7 @@ export default function Footer({ settings }: FooterProps) {
               <li>
                 <button
                   type="button"
-                  onClick={() => scrollToSection("registration")}
+                  onClick={() => navigateSection("registration")}
                   className="text-[#aaa398] hover:text-[#efe9de] transition-colors cursor-pointer text-left"
                 >
                   Registration
@@ -109,48 +122,74 @@ export default function Footer({ settings }: FooterProps) {
             </ul>
           </div>
 
-          {/* Social */}
-          <div className="md:col-span-3">
-            <h4 className="text-[13px] font-medium text-[#efe9de] mb-4">
-              Social
-            </h4>
-            <div className="flex items-center gap-2">
-              {settings.instagramUrl && (
-                <a
-                  href={settings.instagramUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="w-9 h-9 rounded-lg bg-[#1c1a18] border border-[#efe9de]/[0.08] text-[#8a847a] hover:text-[#efe9de] hover:border-[#efe9de]/[0.18] flex items-center justify-center transition-colors"
-                  title="Instagram"
-                  aria-label="Scriptus on Instagram"
-                >
-                  <Instagram className="w-4 h-4" strokeWidth={1.5} />
-                </a>
-              )}
-              {settings.linkedinUrl && (
-                <a
-                  href={settings.linkedinUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="w-9 h-9 rounded-lg bg-[#1c1a18] border border-[#efe9de]/[0.08] text-[#8a847a] hover:text-[#efe9de] hover:border-[#efe9de]/[0.18] flex items-center justify-center transition-colors"
-                  title="LinkedIn"
-                  aria-label="Scriptus on LinkedIn"
-                >
-                  <Linkedin className="w-4 h-4" strokeWidth={1.5} />
-                </a>
-              )}
-              {settings.twitterUrl && (
-                <a
-                  href={settings.twitterUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="w-9 h-9 rounded-lg bg-[#1c1a18] border border-[#efe9de]/[0.08] text-[#8a847a] hover:text-[#efe9de] hover:border-[#efe9de]/[0.18] flex items-center justify-center transition-colors"
-                  title="Twitter"
-                  aria-label="Scriptus on Twitter"
-                >
-                  <Twitter className="w-4 h-4" strokeWidth={1.5} />
-                </a>
-              )}
+          {/* Policies & Social */}
+          <div className="md:col-span-3 space-y-6">
+            <div>
+              <h4 className="text-[13px] font-medium text-[#efe9de] mb-4">
+                Policies
+              </h4>
+              <ul className="space-y-2 text-[14px]">
+                <li>
+                  <Link
+                    href="/privacy/"
+                    className="text-[#aaa398] hover:text-[#efe9de] transition-colors"
+                  >
+                    Privacy policy
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/terms/"
+                    className="text-[#aaa398] hover:text-[#efe9de] transition-colors"
+                  >
+                    Terms &amp; disclosure
+                  </Link>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 className="text-[13px] font-medium text-[#efe9de] mb-3">
+                Social
+              </h4>
+              <div className="flex items-center gap-2">
+                {settings.instagramUrl && (
+                  <a
+                    href={settings.instagramUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-9 h-9 rounded-lg bg-[#1c1a18] border border-[#efe9de]/[0.08] text-[#8a847a] hover:text-[#efe9de] hover:border-[#efe9de]/[0.18] flex items-center justify-center transition-colors"
+                    title="Instagram"
+                    aria-label="Scriptus on Instagram"
+                  >
+                    <Instagram className="w-4 h-4" strokeWidth={1.5} />
+                  </a>
+                )}
+                {settings.linkedinUrl && (
+                  <a
+                    href={settings.linkedinUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-9 h-9 rounded-lg bg-[#1c1a18] border border-[#efe9de]/[0.08] text-[#8a847a] hover:text-[#efe9de] hover:border-[#efe9de]/[0.18] flex items-center justify-center transition-colors"
+                    title="LinkedIn"
+                    aria-label="Scriptus on LinkedIn"
+                  >
+                    <Linkedin className="w-4 h-4" strokeWidth={1.5} />
+                  </a>
+                )}
+                {settings.twitterUrl && (
+                  <a
+                    href={settings.twitterUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-9 h-9 rounded-lg bg-[#1c1a18] border border-[#efe9de]/[0.08] text-[#8a847a] hover:text-[#efe9de] hover:border-[#efe9de]/[0.18] flex items-center justify-center transition-colors"
+                    title="Twitter"
+                    aria-label="Scriptus on Twitter"
+                  >
+                    <Twitter className="w-4 h-4" strokeWidth={1.5} />
+                  </a>
+                )}
+              </div>
             </div>
           </div>
         </div>
