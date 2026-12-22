@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { SiteSettings } from "@/types";
 
@@ -81,14 +82,20 @@ export default function RegistrationSection({ settings }: RegistrationSectionPro
                 <a
                   href={settings.registrationUrl || "https://forms.google.com"}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener noreferrer external"
                   className="h-11 px-5 rounded-lg text-[14px] font-medium text-[#12110f] bg-[#efe9de] hover:bg-white transition-colors duration-150 ease-unslop active:scale-[0.98] inline-flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a449]"
                 >
                   <span>{settings.registrationButtonText || "Complete registration form"}</span>
                   <ArrowUpRight className="w-4 h-4" strokeWidth={1.5} />
                 </a>
                 <p className="text-[12px] text-[#8a847a] mt-3">
-                  Opens external submission form in a new tab
+                  Opens external form on a third-party platform ·{" "}
+                  <Link
+                    href="/privacy/"
+                    className="text-[#aaa398] hover:text-[#efe9de] underline underline-offset-2 transition-colors"
+                  >
+                    Privacy policy
+                  </Link>
                 </p>
               </div>
             )}
