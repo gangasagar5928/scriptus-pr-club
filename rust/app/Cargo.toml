@@ -1,0 +1,28 @@
+[package]
+name = "scriptus-app"
+edition.workspace = true
+version.workspace = true
+
+[[bin]]
+name = "scriptus-app"
+path = "src/main.rs"
+
+[dependencies]
+askama = "0.12"
+axum = { version = "0.8", features = ["multipart"] }
+axum-extra = { version = "0.10", features = ["cookie"] }
+clap = { version = "4", features = ["derive", "env"] }
+scriptus-core = { path = "../crates/core" }
+scriptus-types = { path = "../crates/types" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+time = "0.3"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "signal"] }
+tower-http = { version = "0.6", features = ["fs"] }
+
+[dev-dependencies]
+http-body-util = "0.1"
+tower = { version = "0.5", features = ["util"] }
+
+[lints]
+workspace = true
